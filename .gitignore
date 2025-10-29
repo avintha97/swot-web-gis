@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Builds
+server/.env
+server/.env.*
+server/.DS_Store
+server/dist/
+server/build/
+client/.env
+client/.env.*
+client/.DS_Store
+client/build/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+logs/
